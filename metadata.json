@@ -1,0 +1,6 @@
+{
+  "name": "ShopKart",
+  "description": "Flipkart-style e-commerce platform with 3D product showcase, AI shopping assistant, Razorpay-style payments, and admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
