@@ -41,7 +41,7 @@ Follow these step-by-step instructions to clone, install, and run ShopKart on yo
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/24f3003274-RISHABH/shopkart.git
+git clone https://github.com/24f3003274-RISHABH/ShopKart.git
 cd shopkart
 ```
 
