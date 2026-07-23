@@ -1,68 +1,191 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="100%" height="100%">
-  <rect width="1200" height="675" fill="#f1f5f9" />
-  <!-- Header Bar -->
-  <rect width="1200" height="60" fill="#2563eb" />
-  <text x="40" y="38" fill="#ffffff" font-family="system-ui, sans-serif" font-weight="900" font-size="22" font-style="italic">ShopKart PLUS</text>
-  <rect x="220" y="12" width="450" height="36" rx="8" fill="#ffffff" />
-  <text x="240" y="35" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="14">Search for Products, Brands and More...</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="100%" height="100%">
+  <defs>
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="720" fill="#f1f5f9"/>
+
+  <!-- Top Yellow Announcement Bar -->
+  <rect width="1280" height="28" fill="#ffc107"/>
+  <text x="30" y="18" fill="#0f172a" font-family="system-ui, sans-serif" font-weight="900" font-size="11">BIG BILLION DAYS SALE</text>
+  <text x="175" y="18" fill="#1e293b" font-family="system-ui, sans-serif" font-weight="600" font-size="11">Get up to 80% Off on Top Tech &amp; Fashion + Extra 10% Instant Bank Discount!</text>
+  <text x="1060" y="18" fill="#0f172a" font-family="system-ui, sans-serif" font-weight="bold" font-size="11">🤖 ShopBot AI Concierge   •   ⚡ 450 SuperCoins</text>
+
+  <!-- Main ShopKart Navbar -->
+  <rect y="28" width="1280" height="64" fill="#2563eb"/>
   
-  <!-- Category Bar -->
-  <rect y="60" width="1200" height="45" fill="#ffffff" border-bottom="1px solid #e2e8f0" />
-  <rect x="40" y="70" width="100" height="26" rx="13" fill="#2563eb" />
-  <text x="60" y="87" fill="#ffffff" font-family="system-ui, sans-serif" font-size="12" font-weight="bold">All Products</text>
-  <text x="180" y="87" fill="#475569" font-family="system-ui, sans-serif" font-size="12" font-weight="bold">Mobiles &amp; Tablets</text>
-  <text x="320" y="87" fill="#475569" font-family="system-ui, sans-serif" font-size="12" font-weight="bold">Laptops &amp; Audio</text>
-  <text x="450" y="87" fill="#475569" font-family="system-ui, sans-serif" font-size="12" font-weight="bold">Fashion &amp; Sneakers</text>
-  <text x="600" y="87" fill="#475569" font-family="system-ui, sans-serif" font-size="12" font-weight="bold">Home &amp; Appliances</text>
+  <!-- Logo -->
+  <text x="30" y="65" fill="#ffffff" font-family="system-ui, sans-serif" font-weight="900" font-size="24" font-style="italic">ShopKart</text>
+  <rect x="135" y="47" width="48" height="18" rx="4" fill="#fbbf24"/>
+  <text x="140" y="60" fill="#0f172a" font-family="system-ui, sans-serif" font-weight="900" font-size="10" font-style="italic">PLUS</text>
+  <text x="30" y="80" fill="#93c5fd" font-family="system-ui, sans-serif" font-style="italic" font-size="9" font-weight="bold">Explore Plus ✦</text>
+
+  <!-- Search Bar -->
+  <rect x="230" y="42" width="500" height="38" rx="8" fill="#ffffff"/>
+  <text x="250" y="66" fill="#64748b" font-family="system-ui, sans-serif" font-size="13">Search for Products, Brands and More (e.g., iPhone 15, Sneakers)...</text>
+  <circle cx="710" cy="61" r="10" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <line x1="717" y1="68" x2="723" y2="74" stroke="#2563eb" stroke-width="2"/>
+
+  <!-- User Navigation Buttons -->
+  <rect x="760" y="44" width="90" height="32" rx="6" fill="#ffffff"/>
+  <text x="780" y="65" fill="#2563eb" font-family="system-ui, sans-serif" font-weight="bold" font-size="13">👤 Rahul ▾</text>
+
+  <rect x="865" y="44" width="130" height="32" rx="6" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="880" y="65" fill="#ffffff" font-family="system-ui, sans-serif" font-weight="bold" font-size="12">🏪 Become a Seller</text>
+
+  <rect x="1010" y="44" width="85" height="32" rx="16" fill="#ffc107"/>
+  <text x="1025" y="65" fill="#0f172a" font-family="system-ui, sans-serif" font-weight="900" font-size="12">🛒 Cart <tspan fill="#ffffff" font-size="11" font-weight="900">2</tspan></text>
+
+  <!-- Categories Subheader Bar -->
+  <rect y="92" width="1280" height="42" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  
+  <rect x="30" y="100" width="110" height="26" rx="13" fill="#2563eb"/>
+  <text x="50" y="117" fill="#ffffff" font-family="system-ui, sans-serif" font-weight="bold" font-size="12">📱 All Products</text>
+
+  <text x="170" y="117" fill="#475569" font-family="system-ui, sans-serif" font-weight="bold" font-size="12">📱 Mobiles &amp; Tablets</text>
+  <text x="320" y="117" fill="#475569" font-family="system-ui, sans-serif" font-weight="bold" font-size="12">💻 Laptops &amp; Audio</text>
+  <text x="470" y="117" fill="#475569" font-family="system-ui, sans-serif" font-weight="bold" font-size="12">👟 Fashion &amp; Sneakers</text>
+  <text x="640" y="117" fill="#475569" font-family="system-ui, sans-serif" font-weight="bold" font-size="12">📺 Home &amp; Appliances</text>
+  <text x="810" y="117" fill="#475569" font-family="system-ui, sans-serif" font-weight="bold" font-size="12">⌚ Smartwatches &amp; Tech</text>
 
   <!-- Product Cards Grid -->
-  <!-- Card 1 -->
-  <rect x="40" y="125" width="260" height="240" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" />
-  <rect x="55" y="140" width="230" height="100" rx="8" fill="#f8fafc" />
-  <text x="60" y="258" fill="#1e293b" font-family="system-ui, sans-serif" font-size="12" font-weight="bold">Apple iPhone 15 Pro (128 GB)</text>
-  <rect x="60" y="266" width="36" height="18" rx="4" fill="#16a34a" />
-  <text x="66" y="279" fill="#ffffff" font-family="system-ui, sans-serif" font-size="10" font-weight="bold">4.7 ★</text>
-  <text x="60" y="302" fill="#0f172a" font-family="system-ui, sans-serif" font-size="16" font-weight="900">₹127,990</text>
-  <rect x="60" y="315" width="220" height="32" rx="8" fill="#ffc107" />
-  <text x="125" y="336" fill="#0f172a" font-family="system-ui, sans-serif" font-size="11" font-weight="900">ADD TO CART</text>
+  <!-- Row 1 -->
+  <!-- Product 1 -->
+  <g transform="translate(30, 150)">
+    <rect width="280" height="260" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+    <rect x="15" y="15" width="250" height="110" rx="10" fill="#0f172a"/>
+    <rect x="110" y="30" width="60" height="80" rx="8" fill="#334155" stroke="#94a3b8" stroke-width="1"/>
+    <text x="15" y="145" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11" font-weight="bold">Apple</text>
+    <text x="180" y="145" fill="#2563eb" font-family="system-ui, sans-serif" font-size="10" font-weight="bold">✔ Assured</text>
+    <text x="15" y="165" fill="#0f172a" font-family="system-ui, sans-serif" font-size="12" font-weight="bold">Apple iPhone 15 Pro (128 GB) - Natural Titanium</text>
+    
+    <rect x="15" y="175" width="42" height="18" rx="4" fill="#16a34a"/>
+    <text x="21" y="188" fill="#ffffff" font-family="system-ui, sans-serif" font-size="10" font-weight="bold">4.7 ★</text>
+    <text x="63" y="188" fill="#64748b" font-family="system-ui, sans-serif" font-size="10">(3,420)</text>
 
-  <!-- Card 2 -->
-  <rect x="325" y="125" width="260" height="240" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" />
-  <rect x="340" y="140" width="230" height="100" rx="8" fill="#f8fafc" />
-  <text x="345" y="258" fill="#1e293b" font-family="system-ui, sans-serif" font-size="12" font-weight="bold">Samsung Galaxy S24 Ultra 5G</text>
-  <rect x="345" y="266" width="36" height="18" rx="4" fill="#16a34a" />
-  <text x="351" y="279" fill="#ffffff" font-family="system-ui, sans-serif" font-size="10" font-weight="bold">4.8 ★</text>
-  <text x="345" y="302" fill="#0f172a" font-family="system-ui, sans-serif" font-size="16" font-weight="900">₹129,999</text>
-  <rect x="345" y="315" width="220" height="32" rx="8" fill="#ffc107" />
-  <text x="410" y="336" fill="#0f172a" font-family="system-ui, sans-serif" font-size="11" font-weight="900">ADD TO CART</text>
+    <text x="15" y="212" fill="#0f172a" font-family="system-ui, sans-serif" font-size="16" font-weight="900">₹127,990</text>
+    <text x="95" y="212" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11" text-decoration="line-through">₹134,900</text>
+    <text x="155" y="212" fill="#16a34a" font-family="system-ui, sans-serif" font-size="11" font-weight="bold">5% off</text>
 
-  <!-- Card 3 -->
-  <rect x="610" y="125" width="260" height="240" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" />
-  <rect x="625" y="140" width="230" height="100" rx="8" fill="#f8fafc" />
-  <text x="630" y="258" fill="#1e293b" font-family="system-ui, sans-serif" font-size="12" font-weight="bold">Apple MacBook Air M3 (15.3")</text>
-  <rect x="630" y="266" width="36" height="18" rx="4" fill="#16a34a" />
-  <text x="636" y="279" fill="#ffffff" font-family="system-ui, sans-serif" font-size="10" font-weight="bold">4.9 ★</text>
-  <text x="630" y="302" fill="#0f172a" font-family="system-ui, sans-serif" font-size="16" font-weight="900">₹144,900</text>
-  <rect x="630" y="315" width="220" height="32" rx="8" fill="#ffc107" />
-  <text x="695" y="336" fill="#0f172a" font-family="system-ui, sans-serif" font-size="11" font-weight="900">ADD TO CART</text>
+    <rect x="15" y="222" width="250" height="28" rx="6" fill="#ffc107"/>
+    <text x="92" y="240" fill="#0f172a" font-family="system-ui, sans-serif" font-size="11" font-weight="900">🛒 ADD TO CART</text>
+  </g>
 
-  <!-- Card 4 -->
-  <rect x="895" y="125" width="260" height="240" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" />
-  <rect x="910" y="140" width="230" height="100" rx="8" fill="#f8fafc" />
-  <text x="915" y="258" fill="#1e293b" font-family="system-ui, sans-serif" font-size="12" font-weight="bold">Sony WH-1000XM5 Headphones</text>
-  <rect x="915" y="266" width="36" height="18" rx="4" fill="#16a34a" />
-  <text x="921" y="279" fill="#ffffff" font-family="system-ui, sans-serif" font-size="10" font-weight="bold">4.6 ★</text>
-  <text x="915" y="302" fill="#0f172a" font-family="system-ui, sans-serif" font-size="16" font-weight="900">₹26,990</text>
-  <rect x="915" y="315" width="220" height="32" rx="8" fill="#ffc107" />
-  <text x="980" y="336" fill="#0f172a" font-family="system-ui, sans-serif" font-size="11" font-weight="900">ADD TO CART</text>
+  <!-- Product 2 -->
+  <g transform="translate(330, 150)">
+    <rect width="280" height="260" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+    <rect x="15" y="15" width="250" height="110" rx="10" fill="#1e293b"/>
+    <rect x="105" y="25" width="70" height="90" rx="8" fill="#475569"/>
+    <text x="15" y="145" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11" font-weight="bold">Samsung</text>
+    <text x="180" y="145" fill="#2563eb" font-family="system-ui, sans-serif" font-size="10" font-weight="bold">✔ Assured</text>
+    <text x="15" y="165" fill="#0f172a" font-family="system-ui, sans-serif" font-size="12" font-weight="bold">Samsung Galaxy S24 Ultra 5G (Titanium Gray)</text>
+    
+    <rect x="15" y="175" width="42" height="18" rx="4" fill="#16a34a"/>
+    <text x="21" y="188" fill="#ffffff" font-family="system-ui, sans-serif" font-size="10" font-weight="bold">4.8 ★</text>
+    <text x="63" y="188" fill="#64748b" font-family="system-ui, sans-serif" font-size="10">(2,850)</text>
 
-  <!-- Second Row -->
-  <rect x="40" y="385" width="260" height="240" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" />
-  <rect x="325" y="385" width="260" height="240" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" />
-  <rect x="610" y="385" width="260" height="240" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" />
-  <rect x="895" y="385" width="260" height="240" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" />
+    <text x="15" y="212" fill="#0f172a" font-family="system-ui, sans-serif" font-size="16" font-weight="900">₹129,999</text>
+    <text x="95" y="212" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11" text-decoration="line-through">₹144,999</text>
+    <text x="155" y="212" fill="#16a34a" font-family="system-ui, sans-serif" font-size="11" font-weight="bold">10% off</text>
+
+    <rect x="15" y="222" width="250" height="28" rx="6" fill="#ffc107"/>
+    <text x="92" y="240" fill="#0f172a" font-family="system-ui, sans-serif" font-size="11" font-weight="900">🛒 ADD TO CART</text>
+  </g>
+
+  <!-- Product 3 -->
+  <g transform="translate(630, 150)">
+    <rect width="280" height="260" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+    <rect x="15" y="15" width="250" height="110" rx="10" fill="#0f172a"/>
+    <rect x="80" y="40" width="120" height="65" rx="6" fill="#334155"/>
+    <text x="15" y="145" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11" font-weight="bold">Apple</text>
+    <text x="180" y="145" fill="#2563eb" font-family="system-ui, sans-serif" font-size="10" font-weight="bold">✔ Assured</text>
+    <text x="15" y="165" fill="#0f172a" font-family="system-ui, sans-serif" font-size="12" font-weight="bold">Apple MacBook Air M3 (15.3-inch, 16GB)</text>
+    
+    <rect x="15" y="175" width="42" height="18" rx="4" fill="#16a34a"/>
+    <text x="21" y="188" fill="#ffffff" font-family="system-ui, sans-serif" font-size="10" font-weight="bold">4.9 ★</text>
+    <text x="63" y="188" fill="#64748b" font-family="system-ui, sans-serif" font-size="10">(1,420)</text>
+
+    <text x="15" y="212" fill="#0f172a" font-family="system-ui, sans-serif" font-size="16" font-weight="900">₹144,900</text>
+    <text x="95" y="212" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11" text-decoration="line-through">₹154,900</text>
+    <text x="155" y="212" fill="#16a34a" font-family="system-ui, sans-serif" font-size="11" font-weight="bold">6% off</text>
+
+    <rect x="15" y="222" width="250" height="28" rx="6" fill="#ffc107"/>
+    <text x="92" y="240" fill="#0f172a" font-family="system-ui, sans-serif" font-size="11" font-weight="900">🛒 ADD TO CART</text>
+  </g>
+
+  <!-- Product 4 -->
+  <g transform="translate(930, 150)">
+    <rect width="280" height="260" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+    <rect x="15" y="15" width="250" height="110" rx="10" fill="#ca8a04"/>
+    <circle cx="140" cy="70" r="35" fill="#fef08a"/>
+    <text x="15" y="145" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11" font-weight="bold">Sony</text>
+    <text x="180" y="145" fill="#2563eb" font-family="system-ui, sans-serif" font-size="10" font-weight="bold">✔ Assured</text>
+    <text x="15" y="165" fill="#0f172a" font-family="system-ui, sans-serif" font-size="12" font-weight="bold">Sony WH-1000XM5 Wireless Headphones</text>
+    
+    <rect x="15" y="175" width="42" height="18" rx="4" fill="#16a34a"/>
+    <text x="21" y="188" fill="#ffffff" font-family="system-ui, sans-serif" font-size="10" font-weight="bold">4.6 ★</text>
+    <text x="63" y="188" fill="#64748b" font-family="system-ui, sans-serif" font-size="10">(5,120)</text>
+
+    <text x="15" y="212" fill="#0f172a" font-family="system-ui, sans-serif" font-size="16" font-weight="900">₹26,990</text>
+    <text x="85" y="212" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11" text-decoration="line-through">₹34,990</text>
+    <text x="145" y="212" fill="#16a34a" font-family="system-ui, sans-serif" font-size="11" font-weight="bold">22% off</text>
+
+    <rect x="15" y="222" width="250" height="28" rx="6" fill="#ffc107"/>
+    <text x="92" y="240" fill="#0f172a" font-family="system-ui, sans-serif" font-size="11" font-weight="900">🛒 ADD TO CART</text>
+  </g>
+
+  <!-- Row 2 -->
+  <g transform="translate(30, 430)">
+    <rect width="280" height="260" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+    <rect x="15" y="15" width="250" height="110" rx="10" fill="#3b0764"/>
+    <rect x="25" y="25" width="60" height="18" rx="4" fill="#0f172a"/>
+    <text x="32" y="37" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="9" font-weight="900">📦 3D Model</text>
+    <text x="15" y="145" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11" font-weight="bold">Asus</text>
+    <text x="180" y="145" fill="#2563eb" font-family="system-ui, sans-serif" font-size="10" font-weight="bold">✔ Assured</text>
+    <text x="15" y="165" fill="#0f172a" font-family="system-ui, sans-serif" font-size="12" font-weight="bold">ASUS ROG Strix G16 Gaming Laptop</text>
+    <text x="15" y="212" fill="#0f172a" font-family="system-ui, sans-serif" font-size="16" font-weight="900">₹169,990</text>
+  </g>
+
+  <g transform="translate(330, 430)">
+    <rect width="280" height="260" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+    <rect x="15" y="15" width="250" height="110" rx="10" fill="#f1f5f9"/>
+    <rect x="25" y="25" width="70" height="18" rx="4" fill="#be123c"/>
+    <text x="30" y="37" fill="#ffffff" font-family="system-ui, sans-serif" font-size="9" font-weight="900">DEAL OF THE DAY</text>
+    <text x="15" y="145" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11" font-weight="bold">Apple</text>
+    <text x="180" y="145" fill="#2563eb" font-family="system-ui, sans-serif" font-size="10" font-weight="bold">✔ Assured</text>
+    <text x="15" y="165" fill="#0f172a" font-family="system-ui, sans-serif" font-size="12" font-weight="bold">Apple Watch Series 9 GPS 45mm</text>
+    <text x="15" y="212" fill="#0f172a" font-family="system-ui, sans-serif" font-size="16" font-weight="900">₹41,900</text>
+  </g>
+
+  <g transform="translate(630, 430)">
+    <rect width="280" height="260" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+    <rect x="15" y="15" width="250" height="110" rx="10" fill="#1e1b4b"/>
+    <rect x="25" y="25" width="70" height="18" rx="4" fill="#be123c"/>
+    <text x="30" y="37" fill="#ffffff" font-family="system-ui, sans-serif" font-size="9" font-weight="900">DEAL OF THE DAY</text>
+    <text x="15" y="145" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11" font-weight="bold">LG</text>
+    <text x="180" y="145" fill="#2563eb" font-family="system-ui, sans-serif" font-size="10" font-weight="bold">✔ Assured</text>
+    <text x="15" y="165" fill="#0f172a" font-family="system-ui, sans-serif" font-size="12" font-weight="bold">LG 139 cm (55 inches) 4K OLED TV</text>
+    <text x="15" y="212" fill="#0f172a" font-family="system-ui, sans-serif" font-size="16" font-weight="900">₹114,990</text>
+  </g>
+
+  <g transform="translate(930, 430)">
+    <rect width="280" height="260" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+    <rect x="15" y="15" width="250" height="110" rx="10" fill="#1e293b"/>
+    <rect x="25" y="25" width="70" height="18" rx="4" fill="#be123c"/>
+    <text x="30" y="37" fill="#ffffff" font-family="system-ui, sans-serif" font-size="9" font-weight="900">DEAL OF THE DAY</text>
+    <text x="15" y="145" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11" font-weight="bold">Nike</text>
+    <text x="180" y="145" fill="#2563eb" font-family="system-ui, sans-serif" font-size="10" font-weight="bold">✔ Assured</text>
+    <text x="15" y="165" fill="#0f172a" font-family="system-ui, sans-serif" font-size="12" font-weight="bold">Nike Air Jordan 1 Retro High OG</text>
+    <text x="15" y="212" fill="#0f172a" font-family="system-ui, sans-serif" font-size="16" font-weight="900">₹16,995</text>
+  </g>
 
   <!-- Floating ShopBot AI Button -->
-  <rect x="30" y="610" width="140" height="42" rx="21" fill="#2563eb" stroke="#fbbf24" stroke-width="2" />
-  <text x="50" y="636" fill="#ffffff" font-family="system-ui, sans-serif" font-size="12" font-weight="900">SHOPBOT AI</text>
+  <g transform="translate(25, 650)">
+    <rect width="140" height="46" rx="23" fill="#2563eb" stroke="#fbbf24" stroke-width="2.5"/>
+    <text x="20" y="28" fill="#ffffff" font-family="system-ui, sans-serif" font-weight="900" font-size="12">🤖 SHOPBOT AI</text>
+  </g>
 </svg>
