@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="100%" height="100%">
+  <rect width="1200" height="675" fill="#0f172a" fill-opacity="0.7" />
+  
+  <!-- Checkout Modal Container -->
+  <rect x="200" y="80" width="800" height="515" rx="20" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" />
+  
+  <!-- Modal Header -->
+  <rect x="200" y="80" width="800" height="60" rx="20" fill="#2563eb" />
+  <rect x="200" y="120" width="800" height="20" fill="#2563eb" />
+  <text x="230" y="118" fill="#ffffff" font-family="system-ui, sans-serif" font-weight="900" font-size="20" font-style="italic">ShopKart</text>
+  <rect x="330" y="98" width="120" height="22" rx="4" fill="#1e40af" />
+  <text x="340" y="113" fill="#dbeafe" font-family="system-ui, sans-serif" font-weight="bold" font-size="11">Secure Checkout</text>
+
+  <!-- Progress Steps Bar -->
+  <rect x="200" y="140" width="800" height="40" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />
+  <text x="280" y="165" fill="#2563eb" font-family="system-ui, sans-serif" font-weight="800" font-size="12">1 Cart Items</text>
+  <text x="400" y="165" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12">→</text>
+  <text x="450" y="165" fill="#64748b" font-family="system-ui, sans-serif" font-weight="bold" font-size="12">2 Delivery Address</text>
+  <text x="600" y="165" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12">→</text>
+  <text x="650" y="165" fill="#64748b" font-family="system-ui, sans-serif" font-weight="bold" font-size="12">3 Payment</text>
+
+  <!-- Main Body Content -->
+  <text x="230" y="215" fill="#0f172a" font-family="system-ui, sans-serif" font-weight="800" font-size="14">Shopping Cart (1 items)</text>
+  
+  <!-- Cart Item Box -->
+  <rect x="230" y="235" width="460" height="90" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />
+  <rect x="245" y="245" width="70" height="70" rx="8" fill="#ffffff" stroke="#cbd5e1" />
+  <text x="330" y="265" fill="#1e293b" font-family="system-ui, sans-serif" font-weight="bold" font-size="12">Samsung Galaxy S24 Ultra 5G (Titanium Gray)</text>
+  <text x="330" y="282" fill="#64748b" font-family="system-ui, sans-serif" font-size="11">Samsung</text>
+  <text x="330" y="305" fill="#0f172a" font-family="system-ui, sans-serif" font-weight="900" font-size="15">₹129,999</text>
+  <text x="410" y="305" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11" text-decoration="line-through">₹144,999</text>
+
+  <!-- Proceed to Delivery Button -->
+  <rect x="420" y="350" width="220" height="44" rx="12" fill="#ea580c" />
+  <text x="455" y="377" fill="#ffffff" font-family="system-ui, sans-serif" font-weight="900" font-size="12">PROCEED TO DELIVERY →</text>
+
+  <!-- Price Summary Sidebar -->
+  <rect x="710" y="200" width="260" height="280" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />
+  <text x="730" y="230" fill="#334155" font-family="system-ui, sans-serif" font-weight="900" font-size="12">PRICE DETAILS</text>
+  <line x1="730" y1="240" x2="950" y2="240" stroke="#e2e8f0" stroke-width="1" />
+  <text x="730" y="268" fill="#475569" font-family="system-ui, sans-serif" font-size="12">Price (1 items)</text>
+  <text x="900" y="268" fill="#0f172a" font-family="system-ui, sans-serif" font-size="12">₹289,998</text>
+  <text x="730" y="295" fill="#16a34a" font-family="system-ui, sans-serif" font-weight="bold" font-size="12">Discount</text>
+  <text x="895" y="295" fill="#16a34a" font-family="system-ui, sans-serif" font-weight="bold" font-size="12">- ₹30,000</text>
+  <text x="730" y="322" fill="#b45309" font-family="system-ui, sans-serif" font-weight="bold" font-size="12">SuperCoins Offer</text>
+  <text x="910" y="322" fill="#b45309" font-family="system-ui, sans-serif" font-weight="bold" font-size="12">- ₹100</text>
+  
+  <line x1="730" y1="350" x2="950" y2="350" stroke="#e2e8f0" stroke-width="1" />
+  <text x="730" y="380" fill="#0f172a" font-family="system-ui, sans-serif" font-weight="900" font-size="14">Total Amount</text>
+  <text x="880" y="380" fill="#0f172a" font-family="system-ui, sans-serif" font-weight="900" font-size="14">₹259,898</text>
+
+  <rect x="730" y="405" width="220" height="36" rx="8" fill="#dcfce7" stroke="#bbf7d0" />
+  <text x="750" y="428" fill="#15803d" font-family="system-ui, sans-serif" font-weight="bold" font-size="11">✨ You saved ₹30,100 on this order!</text>
+</svg>

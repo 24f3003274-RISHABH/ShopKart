@@ -1,6 +1,38 @@
 # ShopKart — AI-Powered E-Commerce Platform with 3D Showcase
 
+🌐 **Live Demo Application**: [https://shopkart.ai.studio](https://shopkart.ai.studio)
+
 **ShopKart** is a modern, full-stack Flipkart-inspired e-commerce application built with React, Express, Three.js, and Google Gemini AI. It features interactive 360° 3D product previews, an AI shopping concierge (ShopBot AI), simulated Razorpay payment gateway, Flipkart Plus SuperCoins rewards, live order tracking, seller onboarding, and a full admin management portal.
+
+---
+
+## 📸 Application Screenshots
+
+<div align="center">
+
+### 🛒 Product Catalog & Storefront Showcase
+![ShopKart Storefront Grid](./public/screenshots/1-storefront.svg)
+*Explore flagship electronics with dynamic categories, star ratings, Big Billion Days discounts, and 3D badges.*
+
+<br/>
+
+### 💬 Big Billion Days Banner & ShopBot AI Concierge
+![ShopBot AI & 3D Model Preview](./public/screenshots/4-hero-ai-assistant.svg)
+*Interactive 360° product model rotation alongside Gemini-powered ShopBot AI concierge.*
+
+<br/>
+
+### 💳 Cart & Multi-Step Razorpay Checkout Modal
+![ShopKart Cart & Checkout](./public/screenshots/2-cart-checkout.svg)
+*Shopping cart breakdown, SuperCoins savings redemption, and encrypted Razorpay gateway simulation.*
+
+<br/>
+
+### 🏬 Partner Seller Onboarding Portal
+![ShopKart Seller Portal](./public/screenshots/3-seller-portal.svg)
+*10-minute seller onboarding setup with 0% commission offer and GSTIN verification.*
+
+</div>
 
 ---
 
@@ -41,7 +73,7 @@ Follow these step-by-step instructions to clone, install, and run ShopKart on yo
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/24f3003274-RISHABH/ShopKart.git
+git clone https://github.com/your-username/shopkart.git
 cd shopkart
 ```
 
